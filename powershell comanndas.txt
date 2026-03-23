@@ -1,0 +1,8 @@
+ cd C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple
+
+ python -m venv venv
+activate venv 
+
+pip install -r requirements.txt
+
+streamlit run streamlit_app.py

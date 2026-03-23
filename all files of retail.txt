@@ -1,0 +1,26 @@
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\data\retail_cleaned.csv
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\data\retail_toy.csv
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\models\churn_rf.pkl
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\notebooks\customer_segments.csv
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\notebooks\monthly_forecast_simple.csv
+
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\notebooks\monthly_revenue.png
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\notebooks\pca_customers.csv
+
+C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\notebooks\timeseries_simple.csv
+
+--------------------------------------------------------------------------------------------
+
+
+in few cases we need to                     add r' (read file)
+
+r'C:\Users\TAQHI\Desktop\CTE_STREAMLIT\Retail_project_simple\data\retail_cleaned.csv
+
+
+
